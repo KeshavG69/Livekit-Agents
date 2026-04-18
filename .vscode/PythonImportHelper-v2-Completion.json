@@ -1,0 +1,541 @@
+[
+    {
+        "label": "runpy",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "runpy",
+        "description": "runpy",
+        "detail": "runpy",
+        "documentation": {}
+    },
+    {
+        "label": "annotations",
+        "importPath": "__future__",
+        "description": "__future__",
+        "isExtraImport": true,
+        "detail": "__future__",
+        "documentation": {}
+    },
+    {
+        "label": "os",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "os",
+        "description": "os",
+        "detail": "os",
+        "documentation": {}
+    },
+    {
+        "label": "site",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "site",
+        "description": "site",
+        "detail": "site",
+        "documentation": {}
+    },
+    {
+        "label": "sys",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "sys",
+        "description": "sys",
+        "detail": "sys",
+        "documentation": {}
+    },
+    {
+        "label": "logging",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "logging",
+        "description": "logging",
+        "detail": "logging",
+        "documentation": {}
+    },
+    {
+        "label": "load_dotenv",
+        "importPath": "dotenv",
+        "description": "dotenv",
+        "isExtraImport": true,
+        "detail": "dotenv",
+        "documentation": {}
+    },
+    {
+        "label": "load_dotenv",
+        "importPath": "dotenv",
+        "description": "dotenv",
+        "isExtraImport": true,
+        "detail": "dotenv",
+        "documentation": {}
+    },
+    {
+        "label": "load_dotenv",
+        "importPath": "dotenv",
+        "description": "dotenv",
+        "isExtraImport": true,
+        "detail": "dotenv",
+        "documentation": {}
+    },
+    {
+        "label": "load_dotenv",
+        "importPath": "dotenv",
+        "description": "dotenv",
+        "isExtraImport": true,
+        "detail": "dotenv",
+        "documentation": {}
+    },
+    {
+        "label": "Agent",
+        "importPath": "livekit.agents",
+        "description": "livekit.agents",
+        "isExtraImport": true,
+        "detail": "livekit.agents",
+        "documentation": {}
+    },
+    {
+        "label": "AgentSession",
+        "importPath": "livekit.agents",
+        "description": "livekit.agents",
+        "isExtraImport": true,
+        "detail": "livekit.agents",
+        "documentation": {}
+    },
+    {
+        "label": "JobContext",
+        "importPath": "livekit.agents",
+        "description": "livekit.agents",
+        "isExtraImport": true,
+        "detail": "livekit.agents",
+        "documentation": {}
+    },
+    {
+        "label": "RoomInputOptions",
+        "importPath": "livekit.agents",
+        "description": "livekit.agents",
+        "isExtraImport": true,
+        "detail": "livekit.agents",
+        "documentation": {}
+    },
+    {
+        "label": "WorkerOptions",
+        "importPath": "livekit.agents",
+        "description": "livekit.agents",
+        "isExtraImport": true,
+        "detail": "livekit.agents",
+        "documentation": {}
+    },
+    {
+        "label": "cli",
+        "importPath": "livekit.agents",
+        "description": "livekit.agents",
+        "isExtraImport": true,
+        "detail": "livekit.agents",
+        "documentation": {}
+    },
+    {
+        "label": "Agent",
+        "importPath": "livekit.agents",
+        "description": "livekit.agents",
+        "isExtraImport": true,
+        "detail": "livekit.agents",
+        "documentation": {}
+    },
+    {
+        "label": "AgentSession",
+        "importPath": "livekit.agents",
+        "description": "livekit.agents",
+        "isExtraImport": true,
+        "detail": "livekit.agents",
+        "documentation": {}
+    },
+    {
+        "label": "JobContext",
+        "importPath": "livekit.agents",
+        "description": "livekit.agents",
+        "isExtraImport": true,
+        "detail": "livekit.agents",
+        "documentation": {}
+    },
+    {
+        "label": "RoomInputOptions",
+        "importPath": "livekit.agents",
+        "description": "livekit.agents",
+        "isExtraImport": true,
+        "detail": "livekit.agents",
+        "documentation": {}
+    },
+    {
+        "label": "WorkerOptions",
+        "importPath": "livekit.agents",
+        "description": "livekit.agents",
+        "isExtraImport": true,
+        "detail": "livekit.agents",
+        "documentation": {}
+    },
+    {
+        "label": "cli",
+        "importPath": "livekit.agents",
+        "description": "livekit.agents",
+        "isExtraImport": true,
+        "detail": "livekit.agents",
+        "documentation": {}
+    },
+    {
+        "label": "Agent",
+        "importPath": "livekit.agents",
+        "description": "livekit.agents",
+        "isExtraImport": true,
+        "detail": "livekit.agents",
+        "documentation": {}
+    },
+    {
+        "label": "AgentSession",
+        "importPath": "livekit.agents",
+        "description": "livekit.agents",
+        "isExtraImport": true,
+        "detail": "livekit.agents",
+        "documentation": {}
+    },
+    {
+        "label": "JobContext",
+        "importPath": "livekit.agents",
+        "description": "livekit.agents",
+        "isExtraImport": true,
+        "detail": "livekit.agents",
+        "documentation": {}
+    },
+    {
+        "label": "RoomInputOptions",
+        "importPath": "livekit.agents",
+        "description": "livekit.agents",
+        "isExtraImport": true,
+        "detail": "livekit.agents",
+        "documentation": {}
+    },
+    {
+        "label": "WorkerOptions",
+        "importPath": "livekit.agents",
+        "description": "livekit.agents",
+        "isExtraImport": true,
+        "detail": "livekit.agents",
+        "documentation": {}
+    },
+    {
+        "label": "cli",
+        "importPath": "livekit.agents",
+        "description": "livekit.agents",
+        "isExtraImport": true,
+        "detail": "livekit.agents",
+        "documentation": {}
+    },
+    {
+        "label": "inference",
+        "importPath": "livekit.agents",
+        "description": "livekit.agents",
+        "isExtraImport": true,
+        "detail": "livekit.agents",
+        "documentation": {}
+    },
+    {
+        "label": "llm",
+        "importPath": "livekit.agents",
+        "description": "livekit.agents",
+        "isExtraImport": true,
+        "detail": "livekit.agents",
+        "documentation": {}
+    },
+    {
+        "label": "stt",
+        "importPath": "livekit.agents",
+        "description": "livekit.agents",
+        "isExtraImport": true,
+        "detail": "livekit.agents",
+        "documentation": {}
+    },
+    {
+        "label": "tts",
+        "importPath": "livekit.agents",
+        "description": "livekit.agents",
+        "isExtraImport": true,
+        "detail": "livekit.agents",
+        "documentation": {}
+    },
+    {
+        "label": "Agent",
+        "importPath": "livekit.agents",
+        "description": "livekit.agents",
+        "isExtraImport": true,
+        "detail": "livekit.agents",
+        "documentation": {}
+    },
+    {
+        "label": "AgentSession",
+        "importPath": "livekit.agents",
+        "description": "livekit.agents",
+        "isExtraImport": true,
+        "detail": "livekit.agents",
+        "documentation": {}
+    },
+    {
+        "label": "JobContext",
+        "importPath": "livekit.agents",
+        "description": "livekit.agents",
+        "isExtraImport": true,
+        "detail": "livekit.agents",
+        "documentation": {}
+    },
+    {
+        "label": "RoomInputOptions",
+        "importPath": "livekit.agents",
+        "description": "livekit.agents",
+        "isExtraImport": true,
+        "detail": "livekit.agents",
+        "documentation": {}
+    },
+    {
+        "label": "WorkerOptions",
+        "importPath": "livekit.agents",
+        "description": "livekit.agents",
+        "isExtraImport": true,
+        "detail": "livekit.agents",
+        "documentation": {}
+    },
+    {
+        "label": "cli",
+        "importPath": "livekit.agents",
+        "description": "livekit.agents",
+        "isExtraImport": true,
+        "detail": "livekit.agents",
+        "documentation": {}
+    },
+    {
+        "label": "RunContext",
+        "importPath": "livekit.agents",
+        "description": "livekit.agents",
+        "isExtraImport": true,
+        "detail": "livekit.agents",
+        "documentation": {}
+    },
+    {
+        "label": "noise_cancellation",
+        "importPath": "livekit.plugins",
+        "description": "livekit.plugins",
+        "isExtraImport": true,
+        "detail": "livekit.plugins",
+        "documentation": {}
+    },
+    {
+        "label": "silero",
+        "importPath": "livekit.plugins",
+        "description": "livekit.plugins",
+        "isExtraImport": true,
+        "detail": "livekit.plugins",
+        "documentation": {}
+    },
+    {
+        "label": "noise_cancellation",
+        "importPath": "livekit.plugins",
+        "description": "livekit.plugins",
+        "isExtraImport": true,
+        "detail": "livekit.plugins",
+        "documentation": {}
+    },
+    {
+        "label": "silero",
+        "importPath": "livekit.plugins",
+        "description": "livekit.plugins",
+        "isExtraImport": true,
+        "detail": "livekit.plugins",
+        "documentation": {}
+    },
+    {
+        "label": "noise_cancellation",
+        "importPath": "livekit.plugins",
+        "description": "livekit.plugins",
+        "isExtraImport": true,
+        "detail": "livekit.plugins",
+        "documentation": {}
+    },
+    {
+        "label": "silero",
+        "importPath": "livekit.plugins",
+        "description": "livekit.plugins",
+        "isExtraImport": true,
+        "detail": "livekit.plugins",
+        "documentation": {}
+    },
+    {
+        "label": "noise_cancellation",
+        "importPath": "livekit.plugins",
+        "description": "livekit.plugins",
+        "isExtraImport": true,
+        "detail": "livekit.plugins",
+        "documentation": {}
+    },
+    {
+        "label": "silero",
+        "importPath": "livekit.plugins",
+        "description": "livekit.plugins",
+        "isExtraImport": true,
+        "detail": "livekit.plugins",
+        "documentation": {}
+    },
+    {
+        "label": "MultilingualModel",
+        "importPath": "livekit.plugins.turn_detector.multilingual",
+        "description": "livekit.plugins.turn_detector.multilingual",
+        "isExtraImport": true,
+        "detail": "livekit.plugins.turn_detector.multilingual",
+        "documentation": {}
+    },
+    {
+        "label": "MultilingualModel",
+        "importPath": "livekit.plugins.turn_detector.multilingual",
+        "description": "livekit.plugins.turn_detector.multilingual",
+        "isExtraImport": true,
+        "detail": "livekit.plugins.turn_detector.multilingual",
+        "documentation": {}
+    },
+    {
+        "label": "MultilingualModel",
+        "importPath": "livekit.plugins.turn_detector.multilingual",
+        "description": "livekit.plugins.turn_detector.multilingual",
+        "isExtraImport": true,
+        "detail": "livekit.plugins.turn_detector.multilingual",
+        "documentation": {}
+    },
+    {
+        "label": "aiohttp",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "aiohttp",
+        "description": "aiohttp",
+        "detail": "aiohttp",
+        "documentation": {}
+    },
+    {
+        "label": "function_tool",
+        "importPath": "livekit.agents.llm",
+        "description": "livekit.agents.llm",
+        "isExtraImport": true,
+        "detail": "livekit.agents.llm",
+        "documentation": {}
+    },
+    {
+        "label": "bin_dir",
+        "kind": 5,
+        "importPath": ".venv.bin.activate_this",
+        "description": ".venv.bin.activate_this",
+        "peekOfCode": "bin_dir = os.path.dirname(abs_file)\nbase = bin_dir[: -len(\"bin\") - 1]  # strip away the bin part from the __file__, plus the path separator\n# prepend bin to PATH (this file is inside the bin directory)\nos.environ[\"PATH\"] = os.pathsep.join([bin_dir, *os.environ.get(\"PATH\", \"\").split(os.pathsep)])\nos.environ[\"VIRTUAL_ENV\"] = base  # virtual env is right above bin directory\nos.environ[\"VIRTUAL_ENV_PROMPT\"] = \"livekit-agent\" or os.path.basename(base)  # noqa: SIM222\n# add the virtual environments libraries to the host python import mechanism\nprev_length = len(sys.path)\nfor lib in \"../lib/python3.12/site-packages\".split(os.pathsep):\n    path = os.path.realpath(os.path.join(bin_dir, lib))",
+        "detail": ".venv.bin.activate_this",
+        "documentation": {}
+    },
+    {
+        "label": "base",
+        "kind": 5,
+        "importPath": ".venv.bin.activate_this",
+        "description": ".venv.bin.activate_this",
+        "peekOfCode": "base = bin_dir[: -len(\"bin\") - 1]  # strip away the bin part from the __file__, plus the path separator\n# prepend bin to PATH (this file is inside the bin directory)\nos.environ[\"PATH\"] = os.pathsep.join([bin_dir, *os.environ.get(\"PATH\", \"\").split(os.pathsep)])\nos.environ[\"VIRTUAL_ENV\"] = base  # virtual env is right above bin directory\nos.environ[\"VIRTUAL_ENV_PROMPT\"] = \"livekit-agent\" or os.path.basename(base)  # noqa: SIM222\n# add the virtual environments libraries to the host python import mechanism\nprev_length = len(sys.path)\nfor lib in \"../lib/python3.12/site-packages\".split(os.pathsep):\n    path = os.path.realpath(os.path.join(bin_dir, lib))\n    site.addsitedir(path)",
+        "detail": ".venv.bin.activate_this",
+        "documentation": {}
+    },
+    {
+        "label": "os.environ[\"PATH\"]",
+        "kind": 5,
+        "importPath": ".venv.bin.activate_this",
+        "description": ".venv.bin.activate_this",
+        "peekOfCode": "os.environ[\"PATH\"] = os.pathsep.join([bin_dir, *os.environ.get(\"PATH\", \"\").split(os.pathsep)])\nos.environ[\"VIRTUAL_ENV\"] = base  # virtual env is right above bin directory\nos.environ[\"VIRTUAL_ENV_PROMPT\"] = \"livekit-agent\" or os.path.basename(base)  # noqa: SIM222\n# add the virtual environments libraries to the host python import mechanism\nprev_length = len(sys.path)\nfor lib in \"../lib/python3.12/site-packages\".split(os.pathsep):\n    path = os.path.realpath(os.path.join(bin_dir, lib))\n    site.addsitedir(path)\nsys.path[:] = sys.path[prev_length:] + sys.path[0:prev_length]\nsys.real_prefix = sys.prefix",
+        "detail": ".venv.bin.activate_this",
+        "documentation": {}
+    },
+    {
+        "label": "os.environ[\"VIRTUAL_ENV\"]",
+        "kind": 5,
+        "importPath": ".venv.bin.activate_this",
+        "description": ".venv.bin.activate_this",
+        "peekOfCode": "os.environ[\"VIRTUAL_ENV\"] = base  # virtual env is right above bin directory\nos.environ[\"VIRTUAL_ENV_PROMPT\"] = \"livekit-agent\" or os.path.basename(base)  # noqa: SIM222\n# add the virtual environments libraries to the host python import mechanism\nprev_length = len(sys.path)\nfor lib in \"../lib/python3.12/site-packages\".split(os.pathsep):\n    path = os.path.realpath(os.path.join(bin_dir, lib))\n    site.addsitedir(path)\nsys.path[:] = sys.path[prev_length:] + sys.path[0:prev_length]\nsys.real_prefix = sys.prefix\nsys.prefix = base",
+        "detail": ".venv.bin.activate_this",
+        "documentation": {}
+    },
+    {
+        "label": "os.environ[\"VIRTUAL_ENV_PROMPT\"]",
+        "kind": 5,
+        "importPath": ".venv.bin.activate_this",
+        "description": ".venv.bin.activate_this",
+        "peekOfCode": "os.environ[\"VIRTUAL_ENV_PROMPT\"] = \"livekit-agent\" or os.path.basename(base)  # noqa: SIM222\n# add the virtual environments libraries to the host python import mechanism\nprev_length = len(sys.path)\nfor lib in \"../lib/python3.12/site-packages\".split(os.pathsep):\n    path = os.path.realpath(os.path.join(bin_dir, lib))\n    site.addsitedir(path)\nsys.path[:] = sys.path[prev_length:] + sys.path[0:prev_length]\nsys.real_prefix = sys.prefix\nsys.prefix = base",
+        "detail": ".venv.bin.activate_this",
+        "documentation": {}
+    },
+    {
+        "label": "prev_length",
+        "kind": 5,
+        "importPath": ".venv.bin.activate_this",
+        "description": ".venv.bin.activate_this",
+        "peekOfCode": "prev_length = len(sys.path)\nfor lib in \"../lib/python3.12/site-packages\".split(os.pathsep):\n    path = os.path.realpath(os.path.join(bin_dir, lib))\n    site.addsitedir(path)\nsys.path[:] = sys.path[prev_length:] + sys.path[0:prev_length]\nsys.real_prefix = sys.prefix\nsys.prefix = base",
+        "detail": ".venv.bin.activate_this",
+        "documentation": {}
+    },
+    {
+        "label": "sys.path[:]",
+        "kind": 5,
+        "importPath": ".venv.bin.activate_this",
+        "description": ".venv.bin.activate_this",
+        "peekOfCode": "sys.path[:] = sys.path[prev_length:] + sys.path[0:prev_length]\nsys.real_prefix = sys.prefix\nsys.prefix = base",
+        "detail": ".venv.bin.activate_this",
+        "documentation": {}
+    },
+    {
+        "label": "sys.real_prefix",
+        "kind": 5,
+        "importPath": ".venv.bin.activate_this",
+        "description": ".venv.bin.activate_this",
+        "peekOfCode": "sys.real_prefix = sys.prefix\nsys.prefix = base",
+        "detail": ".venv.bin.activate_this",
+        "documentation": {}
+    },
+    {
+        "label": "sys.prefix",
+        "kind": 5,
+        "importPath": ".venv.bin.activate_this",
+        "description": ".venv.bin.activate_this",
+        "peekOfCode": "sys.prefix = base",
+        "detail": ".venv.bin.activate_this",
+        "documentation": {}
+    },
+    {
+        "label": "Assistant",
+        "kind": 6,
+        "importPath": "1_basic_agent",
+        "description": "1_basic_agent",
+        "peekOfCode": "class Assistant(Agent):\n    def __init__(self) -> None:\n        super().__init__(\n            instructions=\"You are a helpful voice AI assistant.\",\n        )\nasync def entrypoint(ctx: JobContext):\n    session = AgentSession(\n        stt=\"deepgram/nova-3\",\n        llm=\"openai/gpt-4.1-mini\",\n        tts=\"cartesia/sonic-2\",",
+        "detail": "1_basic_agent",
+        "documentation": {}
+    },
+    {
+        "label": "Assistant",
+        "kind": 6,
+        "importPath": "2_semantic_turn_detection",
+        "description": "2_semantic_turn_detection",
+        "peekOfCode": "class Assistant(Agent):\n    def __init__(self) -> None:\n        super().__init__(\n            instructions=\"You are a helpful voice AI assistant.\",\n        )\nasync def entrypoint(ctx: JobContext):\n    session = AgentSession(\n        stt=\"deepgram/nova-3\",\n        llm=\"openai/gpt-4.1-mini\",\n        tts=\"cartesia/sonic-2\",",
+        "detail": "2_semantic_turn_detection",
+        "documentation": {}
+    },
+    {
+        "label": "Assistant",
+        "kind": 6,
+        "importPath": "3_fallback_providers",
+        "description": "3_fallback_providers",
+        "peekOfCode": "class Assistant(Agent):\n    def __init__(self) -> None:\n        super().__init__(\n            instructions=(\n                \"You are an upbeat, slightly sarcastic voice AI for tech support. \"\n                \"Help the caller fix issues without rambling, and keep replies under 3 sentences.\"\n            ),\n        )\nasync def entrypoint(ctx: JobContext):\n    session = AgentSession(",
+        "detail": "3_fallback_providers",
+        "documentation": {}
+    },
+    {
+        "label": "Assistant",
+        "kind": 6,
+        "importPath": "4_tool_calling",
+        "description": "4_tool_calling",
+        "peekOfCode": "class Assistant(Agent):\n    def __init__(self) -> None:\n        super().__init__(\n            instructions=\"You are a helpful voice AI assistant.You can also look up the current weather for any location using the lookup_weather tool.\",\n        )\n    @function_tool\n    async def lookup_weather(self, context: RunContext, location: str) -> str:\n        \"\"\"Look up current weather information for the given location.\"\"\"\n        logger.info(\"Looking up weather for %s\", location)\n        try:",
+        "detail": "4_tool_calling",
+        "documentation": {}
+    }
+]
